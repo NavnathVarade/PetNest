@@ -1,0 +1,12 @@
+# Node.js
+node_modules/
+npm-debug.log
+.env
+.env.local
+.env.*.local
+
+# Python/other if needed
+__pycache__/
+
+# Logs
+*.log
